@@ -1,0 +1,90 @@
+{
+  "_note": "宅配食の各社の事実だけを置く。checked の日に公式サイトで確かめた表示。値段を変えたら checked も直し、node tools/meal/build.js で /meal/ を作り直す。a8 のコードは書き換えない（A8 の掲載サイト「美容のお試しノート」wid=002）。栄養士・監修・効果の表現は書かない。",
+  "checked": "2026-12-13",
+  "services": [
+    {
+      "key": "greenspoon", "name": "GREEN SPOON", "type": "冷凍", "official": "https://green-spoon.jp/", "programId": "s00000020891001",
+      "a8": "4AVIVW+BG0062+4H72+614CX", "banner": "https://www24.a8.net/svt/bgt?aid=260131676692&wid=002&eno=01&mid=s00000020891001013000&mc=1",
+      "cta": "メニューと値段を見る",
+      "price": "初回：1食 税込724円（20食）〜810円（8食）／2回目以降：1食 税込852円〜963円まで（品目の種類で変わる）",
+      "ship": "定期便は全国一律 税込1,089円（北海道・沖縄を除く）",
+      "commit": "回数の約束・違約金なし。初回分は解約・キャンセルできない",
+      "skip": "2回目以降は、次回注文の変更締切日までにマイページや FAQ からスキップ・停止・解約",
+      "trial": "初回は1食の値段が下がる（8・12・20食から選ぶ）",
+      "about": "野菜を多く使ったおかずやスープが届く冷凍の定期便",
+      "calc": [{"label": "GREEN SPOON 初回 8食", "items": 6480, "ship": 1089, "n": 8}, {"label": "GREEN SPOON 初回 12食", "items": 8940, "ship": 1089, "n": 12}, {"label": "GREEN SPOON 初回 20食", "items": 14480, "ship": 1089, "n": 20}]
+    },
+    {
+      "key": "meals", "name": "Meals", "type": "冷凍", "official": "https://meals.delishkitchen.tv/", "programId": "s00000023792001",
+      "a8": "4BCCJK+90HA8Q+53KW+5ZMCH", "banner": "https://www22.a8.net/svt/bgt?aid=260916608545&wid=002&eno=01&mid=s00000023792001006000&mc=1",
+      "cta": "メニューと値段を見る",
+      "price": "7食 6,490円／10食 7,990円／14食 10,489円／21食 14,990円／28食 19,490円（税込）",
+      "ship": "7・10・14食 990円／21食 1,190円／28食 1,690円（税込。北海道・沖縄県は別）",
+      "commit": "定期便。回数の縛りなし（一部のキャンペーンを除く）",
+      "skip": "次回分の注文確定（発送予定日の4日前 午前7:00）まで、マイページから停止・1回おやすみ・内容の変更",
+      "trial": "2回目の注文確定前に止めれば1回だけの利用もできる（一部のキャンペーンを除く）",
+      "about": "レシピ動画の DELISH KITCHEN の冷凍弁当。7食から28食まで選べる",
+      "calc": [{"label": "Meals 7食", "items": 6490, "ship": 990, "n": 7}, {"label": "Meals 10食", "items": 7990, "ship": 990, "n": 10}, {"label": "Meals 14食", "items": 10489, "ship": 990, "n": 14}, {"label": "Meals 21食", "items": 14990, "ship": 1190, "n": 21}, {"label": "Meals 28食", "items": 19490, "ship": 1690, "n": 28}]
+    },
+    {
+      "key": "delipicks", "name": "DELIPICKS", "type": "冷凍", "official": "https://deli-picks.com/", "programId": "s00000022857001",
+      "a8": "4BCCJK+8TXIL6+4WD6+5ZMCH", "banner": "https://www26.a8.net/svt/bgt?aid=260916608534&wid=002&eno=01&mid=s00000022857001006000&mc=1",
+      "cta": "お試しセットを見る",
+      "price": "おかず1食 定価 税込994円（まとめて頼むと割引あり）",
+      "ship": "お試しセットは送料無料（キャンペーン中と案内）",
+      "commit": "お試しセットだけでは定期便にならない",
+      "skip": "定期便は、毎週日曜23:59までに、その1週間後以降に届く分をマイページからキャンセル・スキップ",
+      "trial": "5食のお試しセット。頼んだだけでは定期便にならない",
+      "about": "フレンチのシェフが手がける冷凍弁当。お弁当1個の大きさは縦17.4cm×横14.4cm×高さ2.5cmと案内",
+      "calc": []
+    },
+    {
+      "key": "onemile", "name": "わんまいる 健幸ディナー", "type": "冷凍", "official": "https://www.onemile.jp/", "programId": "s00000013027001",
+      "a8": "4BCCJK+7X6OBE+2SIM+5YRHD", "banner": "https://www26.a8.net/svt/bgt?aid=260916608479&wid=002&eno=01&mid=s00000013027001002000&mc=1",
+      "cta": "セットの内容と値段を見る",
+      "price": "申込ページで確かめられます",
+      "ship": "本州・四国・九州 一律 税込1,080円（北海道・沖縄県 2,645円）",
+      "commit": "初回のあと次回をキャンセルできると案内",
+      "skip": "スキップ・再開は自由と案内",
+      "trial": "初回購入して次回キャンセルできる",
+      "about": "国産の食材を使ったおかずのセットが届く冷凍の定期便",
+      "calc": []
+    },
+    {
+      "key": "fitfood", "name": "FIT FOOD HOME", "type": "冷凍", "official": "https://store.tavenal.com/", "programId": "s00000024360002",
+      "a8": "4BCCJK+93GG9M+57YO+BXYE9", "banner": "https://www28.a8.net/svt/bgt?aid=260916608550&wid=002&eno=01&mid=s00000024360002006000&mc=1",
+      "cta": "お試しセットと値段を見る",
+      "price": "個数で選ぶ（20個入りは最大12%OFFと案内）。値段は商品ページで確かめられます",
+      "ship": "都度購入 税込990円／定期購入 無料（北海道・沖縄は追加の送料）",
+      "commit": "都度購入と定期購入を選べる",
+      "skip": "定期購入の変更は公式サイトの案内で確かめてください",
+      "trial": "お試しセットあり",
+      "about": "国産の素材を使った冷凍の惣菜。水曜14時までの注文で最短その週の土曜に届くと案内",
+      "calc": []
+    },
+    {
+      "key": "taihei", "name": "宅配弁当のタイヘイ", "type": "冷凍", "official": "https://www.familyset.jp/", "programId": "s00000021830001",
+      "a8": "4BA417+6HDYOQ+4OFW+63H8H", "banner": "https://www28.a8.net/svt/bgt?aid=260812267392&wid=002&eno=01&mid=s00000021830001024000&mc=1",
+      "cta": "セットと値段を見る",
+      "price": "1食 775円〜（公式サイトの表示）",
+      "ship": "公式サイトで確かめてください",
+      "commit": "都度購入と定期便を選べる",
+      "skip": "定期便の変更は公式サイトの案内で確かめてください",
+      "trial": "1回だけの購入もできる",
+      "about": "冷凍の弁当を長く扱ってきたタイヘイの通販（タイヘイファミリーセット）",
+      "calc": []
+    },
+    {
+      "key": "mealselect", "name": "ミールセレクト", "type": "定期の惣菜", "official": "https://meal-select.com/", "programId": "s00000027355001",
+      "a8": "4BCCJK+8P61QY+5V2M+5YZ75", "banner": "https://www22.a8.net/svt/bgt?aid=260916608526&wid=002&eno=01&mid=s00000027355001003000&mc=1",
+      "cta": "定期プランと値段を見る",
+      "price": "定期プランの目安は 3,400円台〜9,000円台（プランと人数で変わる）",
+      "ship": "公式サイトで確かめてください",
+      "commit": "定期プラン",
+      "skip": "公式サイトの案内で確かめてください",
+      "trial": "",
+      "about": "紀ノ国屋・大戸屋など、店の惣菜を選んで届けてもらう定期の宅配。配達できる地域は公式サイトで確かめてください",
+      "calc": []
+    }
+  ]
+}
