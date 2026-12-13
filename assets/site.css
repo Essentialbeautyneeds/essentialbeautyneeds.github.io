@@ -213,3 +213,14 @@ p{margin:0 0 16px}
 .sec-img{margin:0 0 18px}
 .sec-img img{width:100%;aspect-ratio:8/3;object-fit:cover;border-radius:3px;display:block;background:var(--soft)}
 @media(max-width:640px){.sec-img{margin:0 -20px 16px}.sec-img img{border-radius:0;aspect-ratio:2/1}}
+/* 記事カードに色（2026-12-13 esthe から） */
+.phase-color a{--c:var(--rose);--bg:#fbeff2;position:relative;background:var(--bg);border:0;border-top:4px solid var(--c);padding:16px 18px 18px;transition:transform .15s,box-shadow .15s}
+.phase-color a:nth-child(5n+2){--c:var(--leaf);--bg:#eef3ec}
+.phase-color a:nth-child(5n+3){--c:#a8875c;--bg:#f7f0e6}
+.phase-color a:nth-child(5n+4){--c:#8a6fa8;--bg:#f2eef8}
+.phase-color a:nth-child(5n+5){--c:#c9774f;--bg:#fbf0ea}
+.phase-color a:hover{background:var(--bg);border-color:var(--c);transform:translateY(-2px);box-shadow:0 6px 16px rgba(61,56,54,.08)}
+.phase-color .k{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;color:#fff;background:var(--c);padding:2px 10px;border-radius:20px;margin:0 0 10px}
+.phase-color .t{color:var(--ink)}
+.phase-color .d{color:#5f5a57}
+.phase-color .go{display:block;text-align:left;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--c)}
