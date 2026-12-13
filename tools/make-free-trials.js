@@ -51,7 +51,7 @@ const main = `
 <nav class="crumb" aria-label="現在位置" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:#6f6a67;padding:14px 0 0;font-family:'Zen Kaku Gothic New',sans-serif">
   <a href="index.html" ${L}>トップ</a><span aria-hidden="true">›</span><a href="trial-collection.html" ${L}>体験リスト</a><span aria-hidden="true">›</span><span>無料でできること</span>
 </nav>
-<div class="hero-img" style="margin-top:14px"><img src="images/top/free-hero.webp" alt="タブレットで体験の予約を見る女性" width="1672" height="941" fetchpriority="high" style="object-position:center 30%"></div>
+<div class="hero-img" style="margin-top:14px"><img src="images/top/free-hero.webp" alt="タブレットで体験の予約を見る女性" width="1200" height="675" fetchpriority="high" style="object-position:center 30%"></div>
 <nav class="toc" aria-label="目次" style="margin:0 0 4px;padding:16px 18px;background:#fbfbf9;border:1px solid #e8e6e1">
   <p style="margin:0 0 9px;font-size:10.5px;letter-spacing:.14em;color:#5f7a63;font-weight:700;font-family:'Zen Kaku Gothic New',sans-serif">このページの内容</p>
   <ol style="margin:0;padding-left:20px;display:grid;gap:5px;font-size:13.5px;line-height:1.65;font-family:'Zen Kaku Gothic New',sans-serif">
