@@ -224,3 +224,9 @@ p{margin:0 0 16px}
 .phase-color .t{color:var(--ink)}
 .phase-color .d{color:#5f5a57}
 .phase-color .go{display:block;text-align:left;margin-top:10px;font-size:12.5px;font-weight:700;color:var(--c)}
+/* ブロックごとに1色（花嫁の準備など、カードが多いページ） */
+.phase-color.pc.pc-1 a{--c:var(--rose);--bg:#fbeff2}
+.phase-color.pc.pc-2 a{--c:var(--leaf);--bg:#eef3ec}
+.phase-color.pc.pc-3 a{--c:#a8875c;--bg:#f7f0e6}
+.phase-color.pc.pc-4 a{--c:#8a6fa8;--bg:#f2eef8}
+.phase-color.pc.pc-5 a{--c:#c9774f;--bg:#fbf0ea}
