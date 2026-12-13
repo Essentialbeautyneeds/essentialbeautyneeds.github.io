@@ -208,3 +208,8 @@ p{margin:0 0 16px}
 .ix-band>img{width:100%;height:340px;object-fit:cover;object-position:center 30%;display:block}
 .ix-band-in{padding:18px 18px 22px;background:var(--paper)}
 @media(min-width:760px){.ix-band>img{height:420px}.ix-band-in{position:absolute;left:24px;bottom:24px;max-width:380px;background:rgba(253,253,252,.93);padding:22px 24px}}
+/* 分類のページの写真（2026-12-13） */
+.phero .hero-img img{height:clamp(200px,40vw,340px);object-position:center 40%}
+.sec-img{margin:0 0 18px}
+.sec-img img{width:100%;aspect-ratio:8/3;object-fit:cover;border-radius:3px;display:block;background:var(--soft)}
+@media(max-width:640px){.sec-img{margin:0 -20px 16px}.sec-img img{border-radius:0;aspect-ratio:2/1}}
